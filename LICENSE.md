@@ -17,3 +17,7 @@ As long as you:
 - **Do not use them commercially:** you may not sell them or use them for commercial purposes.
 
 This summary is not a substitute for the full license at the link above.
+
+## Third-party material
+
+- `sheets/markdown-cheat-sheet.md`: "Markdown Cheat Sheet" by Matt Cone, from [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), not CC BY-NC 4.0.

@@ -1,46 +1,40 @@
 ---
-# == Identity ==
-sheet_id: 510A-03-fact-sheet        # course-week-shortname, lowercase, hyphens
-title: Writing a Fact Sheet
+# == Identify ==
+sheet_id: 510A-03-02-fact-sheet     # course, week, sequence, short name; matches the file name
 course: 510A
-instructor: CM Lowry
-week: 3                             # 1-10, or 0 for "any week" reference sheets
 
-# == What kind of sheet ==
-sheet_type: concept-and-instruction # concept | instruction | concept-and-instruction
-topics:                             # 1-4 terms, chosen from the list in the schema
-  - authorship
-  - provenance
+# == Describe ==
+title: Writing a Fact Sheet
 summary: >
   One or two plain sentences on what this sheet covers and what
   students will have made when they finish.
+topics:                             # 1-4 terms from the list in the schema
+  - authorship
+  - provenance
 
-# == Doing the work ==
-build_file: fact-sheet.md           # file students create or edit; leave blank if none
-time_estimate: 45                   # minutes
-prerequisites:                      # sheet_ids students should read first
-  - 510A-01-repo-setup
-related:                            # sheet_ids or gist URLs worth reading next
-  - 510A-05-grounding-rules
+# == Order ==
+week: 3                             # 1-10, or 0 for reference sheets
+sequence: 2                         # reading order within the week
 
 # == Provenance ==
 author: CM Lowry
 created: 2026-11-25
 updated: 2026-11-25
-version: 1.0
+ai_use: none                        # none | research only | edited
+
+# == Lifecycle ==
 status: draft                       # draft | published | retired
-ai_use: edited                      # none | research only | edited
-sources:
-  - title: "7 Principles for Designing Help Topics in the Age of the Web"
-    author: Mark Baker
-    year: 2013
-    url: ""
+version: 1.0                        # 1.1 for small fixes, 2.0 for big rewrites
+
+# == Rights ==
 license: CC BY-NC 4.0
 ---
 
 # Writing a Fact Sheet
 
-**510A · Week 3 · Topics: authorship, provenance**
+**510A · Week 3 · Sheet 2 of 4 · Topics: authorship, provenance**
+
+> **Builds on:** One or two sentences linking this sheet to the one before it.
 
 ## What this is
 
@@ -50,32 +44,9 @@ One or two sentences. Name the concept and the job it does.
 
 Two or three sentences connecting the concept to the course question: where does truth live in an AI answer?
 
-## Key terms
-
-| Term | Plain meaning |
-|---|---|
-| Term one | What it is, in one line |
-| Term two | What it is, in one line |
-
 ## How it works
 
 Short explanation of the concept. One worked example if it helps.
-
-## Steps
-
-1. First action, stated as a command.
-2. Second action.
-3. Third action.
-
-## Check your work
-
-- [ ] Checkpoint students can confirm on their own
-- [ ] Second checkpoint
-- [ ] Third checkpoint
-
-## Where to save it
-
-File name, folder in the repo, and how to commit it.
 
 ## Not covered here
 
@@ -85,6 +56,20 @@ What this sheet leaves out, and where to find it.
 
 - Author, *Title* (year). Link.
 
-## Related sheets
+## In class
 
-- [510A-05-grounding-rules](link)
+[Build 2: Short Action Name](../builds/sheet-id-build.md). One sentence on what students do in class.
+
+## All 510A sheets
+
+1. [Sheet 1: Title](sheet-id.md)
+2. **Sheet 2: Title** (this sheet)
+3. [Sheet 3: Title](sheet-id.md)
+
+[Glossary](510A-00-glossary.md): every term, A to Z
+
+[Markdown cheat sheet](markdown-cheat-sheet.md): every Markdown mark, by Matt Cone, [The Markdown Guide](https://www.markdownguide.org/cheat-sheet/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+[Sheet index](README.md)
+
+<!-- New terms go in the glossary, not in the sheet. Steps and checklists go in the build, not the reading. -->

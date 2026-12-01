@@ -1,132 +1,124 @@
-# Schema for 510A concept + instruction sheets
-# Format: JSON Schema (draft 2020-12), written in YAML so it is easy to read.
-# It describes the frontmatter block at the top of each sheet.
+# 510A sheet schema
+#
+# The rules for the frontmatter at the top of every 510A sheet.
+# For each field, it lists:
+#   description: what the field records
+#   required:    whether every sheet must have it
+#   kind:        what kind of value it takes
+#   allowed:     the only values it accepts (for fields with a fixed list)
+#   example:     a correct value
 
-$schema: "https://json-schema.org/draft/2020-12/schema"
-title: 510A Sheet Frontmatter
-type: object
-additionalProperties: false
+# == Identify: which file is this? ==
 
-required:
-  - sheet_id
-  - title
-  - course
-  - instructor
-  - week
-  - sheet_type
-  - topics
-  - summary
-  - author
-  - updated
-  - status
-  - ai_use
+sheet_id:
+  description: The sheet's unique ID. It matches the file name, without .md
+  required: yes
+  kind: text, written as course-week-sequence-shortname, lowercase, with hyphens
+  example: 510A-00-04-metadata
 
-properties:
+course:
+  description: The course this sheet belongs to
+  required: yes
+  kind: one value from the list
+  allowed: [510A]
+  example: 510A
 
-  # == Identity ==
-  sheet_id:
-    description: Unique ID. Course, two-digit week, short name. Example 510A-03-fact-sheet
-    type: string
-    pattern: "^510A-[0-9]{2}-[a-z0-9-]+$"
-  title:
-    description: Human-readable title. Also use it as the gist description.
-    type: string
-    maxLength: 80
-  course:
-    type: string
-    const: 510A
-  instructor:
-    type: string
-    default: CM Lowry
-  week:
-    description: Week the sheet belongs to. 0 means a reference sheet for any week.
-    type: integer
-    minimum: 0
-    maximum: 10
+# == Describe: what is it, and what is it about? ==
 
-  # == What kind of sheet ==
-  sheet_type:
-    description: concept explains an idea; instruction walks through steps; concept-and-instruction does both.
-    type: string
-    enum: [concept, instruction, concept-and-instruction]
-  topics:
-    description: 1 to 4 terms from the controlled list. Add new terms here first, then use them in sheets.
-    type: array
-    minItems: 1
-    maxItems: 4
-    uniqueItems: true
-    items:
-      type: string
-      enum:
-        - ai-basics
-        - content-infrastructure
-        - content-standards
-        - authorship
-        - provenance
-        - retrieval
-        - grounding
-        - vocabulary
-        - classification
-        - evaluation
-        - human-judgment
-        - governance
-        - media-theory
-        - markdown-yaml
-        - github
-  summary:
-    description: One or two sentences. What the sheet covers and what students make.
-    type: string
-    maxLength: 300
+title:
+  description: The sheet's title, as readers see it
+  required: yes
+  kind: text, 80 characters or fewer
+  example: Metadata
 
-  # == Doing the work ==
-  build_file:
-    description: The repository file students create or edit, if any.
-    type: [string, "null"]
-  time_estimate:
-    description: Minutes to complete.
-    type: integer
-    minimum: 1
-  prerequisites:
-    description: sheet_ids to read first.
-    type: array
-    items:
-      type: string
-      pattern: "^510A-[0-9]{2}-[a-z0-9-]+$"
-  related:
-    description: sheet_ids or gist URLs to read next.
-    type: array
-    items:
-      type: string
+summary:
+  description: What the sheet covers, in one or two sentences
+  required: yes
+  kind: text, 300 characters or fewer
+  example: What metadata is, and why it matters to people and AI tools.
 
-  # == Provenance ==
-  author:
-    type: string
-  created:
-    type: string
-    format: date
-  updated:
-    type: string
-    format: date
-  version:
-    description: Bump the first number for big rewrites, the second for small fixes.
-    type: [string, number]
-  status:
-    type: string
-    enum: [draft, published, retired]
-  ai_use:
-    description: Same scale students use on their fact sheets.
-    type: string
-    enum: [none, research only, edited]
-  sources:
-    type: array
-    items:
-      type: object
-      required: [title]
-      additionalProperties: false
-      properties:
-        title: { type: string }
-        author: { type: string }
-        year: { type: integer }
-        url: { type: string }
-  license:
-    type: string
+topics:
+  description: What the sheet is about. To add a new term, add it to this list first, then use it in a sheet.
+  required: yes
+  kind: a list of 1 to 4 terms from the allowed list, with no repeats
+  allowed:
+    - ai-basics
+    - content-infrastructure
+    - content-standards
+    - authorship
+    - provenance
+    - retrieval
+    - grounding
+    - vocabulary
+    - classification
+    - evaluation
+    - human-judgment
+    - governance
+    - media-theory
+    - markdown-yaml
+    - github
+  example: [content-infrastructure, provenance]
+
+# == Order: where does it fit? ==
+
+week:
+  description: The week the sheet belongs to. 0 means a reference sheet for any week.
+  required: yes
+  kind: a whole number from 0 to 10
+  example: 0
+
+sequence:
+  description: Reading order within the week. Leave it out for reference pages like the glossary.
+  required: no
+  kind: a whole number, 1 or higher
+  example: 3
+
+# == Provenance: who made it, when, and how? ==
+
+author:
+  description: Who wrote the sheet and stands behind it
+  required: yes
+  kind: text
+  example: CM Lowry
+
+created:
+  description: The date the sheet was first made. It never changes.
+  required: yes
+  kind: a date, written YYYY-MM-DD
+  example: 2026-11-25
+
+updated:
+  description: The date of the last change to the content
+  required: yes
+  kind: a date, written YYYY-MM-DD
+  example: 2026-11-30
+
+ai_use:
+  description: How AI was used to make the sheet. The same scale students use on their own work.
+  required: yes
+  kind: one value from the list
+  allowed: [none, research only, edited]
+  example: edited
+
+# == Lifecycle: is it current? ==
+
+status:
+  description: Whether the sheet is ready for students
+  required: yes
+  kind: one value from the list
+  allowed: [draft, published, retired]
+  example: published
+
+version:
+  description: Which version this is. Raise the first number for big rewrites and the second for small fixes.
+  required: yes
+  kind: a number like 1.0
+  example: 1.1
+
+# == Rights: how can it be reused? ==
+
+license:
+  description: How others may reuse the sheet
+  required: yes
+  kind: text
+  example: CC BY-NC 4.0
