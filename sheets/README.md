@@ -21,7 +21,7 @@ Read these in order. Each sheet builds on the one before it.
 | 4 | [Metadata](510A-00-04-metadata.md) | Deciding what facts to record about a file, and why |
 | 5 | [YAML and Frontmatter](510A-00-05-yaml-frontmatter.md) | Writing those facts at the top of the file |
 | 6 | [Schemas](510A-00-06-schema.md) | Rules that keep every file's facts consistent |
-| 7 | [How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md) | Sheets 3 to 6 combined into one file people and machines can use |
+| 7 | [Topics](510A-00-07-knowledge-unit.md) | What a topic is, and why it is the unit people trust and AI tools use |
 
 **The tools**
 

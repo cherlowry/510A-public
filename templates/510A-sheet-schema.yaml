@@ -37,7 +37,7 @@ summary:
   kind: text, 300 characters or fewer
   example: What metadata is, and why it matters to people and AI tools.
 
-topics:
+subjects:
   description: What the sheet is about. To add a new term, add it to this list first, then use it in a sheet.
   required: yes
   kind: a list of 1 to 4 terms from the allowed list, with no repeats

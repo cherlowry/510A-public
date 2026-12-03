@@ -29,10 +29,19 @@ Alone, with a partner checking each step. Partners swap repository links at the 
 ## Steps
 
 1. **Write first (alone, 3 minutes).** Name your repository, using lowercase and hyphens, like `brand-rules`. Write one sentence saying what it will hold.
-2. **Create the repository (10 minutes).** On github.com, choose **New repository**. Enter the name, choose **Public**, and choose the option to add a README. Create it.
-3. **Make a change (5 minutes).** Open `README.md` and click the pencil icon to edit it. Add your sentence from step 1. Commit the change with a short note, like `Describe this repository`.
-4. **Upload your files (5 minutes).** Choose **Add file > Upload files** and add your `.md` files from earlier builds. Commit with a short note.
-5. **Read the history (5 minutes).** Click one file, then **History**. Click a commit to see exactly what changed. Removed text shows in red, and added text shows in green.
+   - *Why:* The name and that sentence are the first things a person or an AI tool learns about your repository.
+2. **Create the repository (10 minutes).** **On github.com:** choose **New repository**. Enter the name, choose **Public**, and choose the option to add a README. Click **Create repository**.
+   - *Why:* Public lets your partner and instructor open it with a link. The README is the cover page people see first.
+   - *How you know it worked:* You see your repository's page, with your username and the repository name at the top.
+3. **Make a change (5 minutes).** **On github.com:** open `README.md` and click the pencil icon to edit it. Add your sentence from step 1. Click **Commit changes**, and write a short note, like `Describe this repository`.
+   - *Why:* An edit on the website is committed right away. You'll see how GitHub records it.
+   - *How you know it worked:* Your sentence shows on the repository's front page.
+4. **Upload your files (5 minutes).** **On github.com:** choose **Add file > Upload files** and add your `.md` files from earlier builds. Commit with a short note.
+   - *Why:* Your topics are now in the remote copy, on GitHub. In Build 9, you'll make a local copy on your computer.
+   - *How you know it worked:* Your files appear in the list on the repository's page.
+5. **Read the history (5 minutes).** **On github.com:** click one file, then **History**. Click a commit to see exactly what changed. Removed text shows in red, and added text shows in green.
+   - *Why:* This history is provenance: who changed what, and when.
+   - *How you know it worked:* You can say who last changed the file, and when.
 6. **Swap (2 minutes).** Send your partner your repository link. Open theirs. Can you tell what it's for from the README alone?
 
 ## Share out

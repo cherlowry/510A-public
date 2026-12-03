@@ -5,7 +5,7 @@ title: YAML and Frontmatter
 summary: >
   How to write metadata into a file as YAML frontmatter, and how to
   avoid the most common errors.
-topics:
+subjects:
   - markdown-yaml
   - provenance
 week: 0
@@ -61,7 +61,7 @@ Five rules cover almost everything you'll write.
 2. **Lists use dashes.** Put each item on its own line, starting with a dash and a space.
 
    ```yaml
-   topics:
+   subjects:
      - content-standards
      - vocabulary
    ```
@@ -103,13 +103,7 @@ Five rules cover almost everything you'll write.
 
 **[What is YAML?](https://www.redhat.com/en/topics/automation/what-is-yaml).** | *Red Hat. 2023*
 
-**What it's about:** A short introduction to YAML on its own terms: what it is, its syntax rules, and what it's used for. It explains that the name stresses YAML is for data, not documents.
-
-**Why read it:** It covers the rules in this sheet, plus a few more, outside the context of documentation.
-
-**What to think about:** Red Hat sells automation software that uses YAML, and the second half of the page promotes it. YAML was designed mainly for software settings. What does it mean that writers now use it to describe documents?
-
-**What to read:** Optional. Read "Overview," "YAML syntax," and "YAML syntax example." Skip the sections about Ansible, Kubernetes, and Red Hat products.
+A short introduction to YAML outside of documentation, covering the rules in this sheet and a few more. If you want more, read "Overview," "YAML syntax," and "YAML syntax example," and skip the product promotion that follows.
 
 ## In class
 
@@ -124,7 +118,7 @@ Five rules cover almost everything you'll write.
 4. [Sheet 4: Metadata](510A-00-04-metadata.md)
 5. **Sheet 5: YAML and Frontmatter** (this sheet)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)

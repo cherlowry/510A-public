@@ -13,15 +13,16 @@ status: draft
 
 # Build: Make It Stand Alone
 
-**510A · Build 7 · For [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](../sheets/510A-00-07-knowledge-unit.md)**
+**510A · Build 7 · For [Sheet 7: Topics](../sheets/510A-00-07-knowledge-unit.md)**
 
-> **Goal:** Write one self-contained unit of knowledge yourself, then test whether a person and an AI tool can each use it on its own.
+> **Goal:** Write one topic yourself, then test whether a person and an AI tool can each use it on its own.
 
 ## What you need
 
 - Your group's schema from [Build 6](510A-00-06-schema-build.md)
 - A topic you know well, in a domain you might use for the course project
 - Optional: an AI tool where you can upload a file, such as a Claude Project
+- Optional checklist: the seven principles from [this week's reading](https://blog.adobe.com/en/publish/2013/10/10/7-principles-for-designing-help-topics-in-the-age-of-the-web)
 
 ## How you'll work
 
@@ -51,6 +52,7 @@ Show one result. Finish these sentences:
 ## You're done when
 
 - [ ] Your file covers one topic and follows your group's schema
+- [ ] The first lines state the subject, and the file says what it doesn't cover
 - [ ] Every section passes the person test
 - [ ] You wrote every sentence yourself
 

@@ -8,7 +8,7 @@ title: Writing a Fact Sheet
 summary: >
   One or two plain sentences on what this sheet covers and what
   students will have made when they finish.
-topics:                             # 1-4 terms from the list in the schema
+subjects:                             # 1-4 terms from the list in the schema
   - authorship
   - provenance
 
@@ -32,7 +32,7 @@ license: CC BY-NC 4.0
 
 # Writing a Fact Sheet
 
-**510A · Week 3 · Sheet 2 of 4 · Topics: authorship, provenance**
+**510A · Week 3 · Sheet 2 of 4 · Subjects: authorship, provenance**
 
 > **Builds on:** One or two sentences linking this sheet to the one before it.
 

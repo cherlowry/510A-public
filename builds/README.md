@@ -59,7 +59,7 @@ Step 1 is where the most important judgment happens, so it has its own reading a
 | 4 | [Questions before fields](510A-00-04-metadata-build.md) | [Metadata](../sheets/510A-00-04-metadata.md) | Paper |
 | 5 | [Label your file](510A-00-05-yaml-frontmatter-build.md) | [YAML and Frontmatter](../sheets/510A-00-05-yaml-frontmatter.md) | A text editor |
 | 6 | [Agree on the rules](510A-00-06-schema-build.md) | [Schemas](../sheets/510A-00-06-schema.md) | Paper, a text editor |
-| 7 | [Make it stand alone](510A-00-07-knowledge-unit-build.md) | [Unit of Knowledge](../sheets/510A-00-07-knowledge-unit.md) | A text editor, optional AI tool |
+| 7 | [Make it stand alone](510A-00-07-knowledge-unit-build.md) | [Topics](../sheets/510A-00-07-knowledge-unit.md) | A text editor, optional AI tool |
 | 8 | [Make a repository](510A-00-08-github-build.md) | [GitHub](../sheets/510A-00-08-github.md) | GitHub website |
 | 9 | [Commit and push](510A-00-09-github-desktop-build.md) | [GitHub Desktop](../sheets/510A-00-09-github-desktop.md) | GitHub Desktop |
 | 10 | [Find every name](510A-00-10-vs-code-build.md) | [VS Code](../sheets/510A-00-10-vs-code.md) | VS Code |

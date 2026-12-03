@@ -5,7 +5,7 @@ title: Glossary
 summary: >
   Every term from the 510A reference sheets, in alphabetical order, with
   a plain definition and links to the sheets that explain it.
-topics:
+subjects:
   - markdown-yaml
   - github
   - content-infrastructure
@@ -42,12 +42,13 @@ Each term links to the sheets that explain it.
 | Term | Plain meaning | Sheets |
 |---|---|---|
 | Changes | In GitHub Desktop, the list of files you've edited since your last commit. | [9](510A-00-09-github-desktop.md) |
-| Clone | Download a repository to your computer and keep it connected to GitHub. | [9](510A-00-09-github-desktop.md) |
+| Clone | Copy a repository from GitHub to your computer, which creates the local folder. You clone once. After that, you pull to get updates. | [9](510A-00-09-github-desktop.md) |
 | Code block | In Markdown, text between two lines of three backticks (```` ``` ````), shown exactly as typed. A word after the opening backticks, like `yaml`, labels what's inside. Used for examples. | [3](510A-00-03-markdown.md), [5](510A-00-05-yaml-frontmatter.md) |
 | Command Palette | In VS Code, a search box for every command. | [10](510A-00-10-vs-code.md) |
-| Commit | A saved snapshot of changes, with a short note explaining what changed. To commit is to save that snapshot. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
+| Commit | A labeled snapshot of your changes, saved on your computer. Think of it as "save with a caption." It doesn't reach GitHub until you push. To commit is to save that snapshot. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
 | Content layer | The Markdown body of a file. The information itself. | [7](510A-00-07-knowledge-unit.md) |
-| Controlled vocabulary | A fixed list of words a field can use, chosen by people so everyone labels things the same way. | [6](510A-00-06-schema.md) |
+| Content pipeline | The steps content moves through, from the people who write it to the websites and AI tools that use it. | [7](510A-00-07-knowledge-unit.md) |
+| Controlled vocabulary | A fixed list of words a field can use, chosen by people so everyone uses the same word for the same thing. That way, people and tools can find every file that matches. | [6](510A-00-06-schema.md) |
 
 ## D
 
@@ -56,12 +57,14 @@ Each term links to the sheets that explain it.
 | Data type | The kind of value a field holds, such as text, a number, a date, or a list. | [6](510A-00-06-schema.md) |
 | Descriptive metadata | Metadata that helps people find a document and understand what it's about. | [4](510A-00-04-metadata.md) |
 | Docs as code | Managing writing with the same tools and habits software teams use to manage code. | [1](510A-00-01-docs-as-code.md) |
+| Document | A container for writing, like a report, manual, or handbook. A print-era idea. One document can hold many topics. | [7](510A-00-07-knowledge-unit.md) |
 | Documentation (docs) | Writing that helps someone understand or use something. Help pages, guides, style guides, and policies are all docs. | [1](510A-00-01-docs-as-code.md) |
 
 ## E
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
+| Epistemic truth | Standardized human judgment about what's considered authoritative within a system. Policies, laws, and style guides are examples. | [7](510A-00-07-knowledge-unit.md) |
 | Explorer | In VS Code, the file list on the left side of the window. | [10](510A-00-10-vs-code.md) |
 | Extension | An add-on that gives VS Code new features. | [10](510A-00-10-vs-code.md) |
 
@@ -107,12 +110,13 @@ Each term links to the sheets that explain it.
 | Term | Plain meaning | Sheets |
 |---|---|---|
 | Key | The label in a YAML field. In `author: CM Lowry`, the key is `author`. | [5](510A-00-05-yaml-frontmatter.md) |
+| Knowledge base | The content a pipeline uses to build things, answer questions, and do other tasks. In 510A, the topics you write for your project. | [7](510A-00-07-knowledge-unit.md) |
 
 ## L
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| Local | On your computer. | [9](510A-00-09-github-desktop.md) |
+| Local | On your computer. Your local copy of a repository is the folder where you write. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
 
 ## M
 
@@ -140,18 +144,18 @@ Each term links to the sheets that explain it.
 | Problem statement | A short description of who has a problem, what they need to do, and why it matters, written before anyone decides on a solution. Also called a user need statement. | [2](510A-00-02-problem.md) |
 | Provenance | Who made a file, when, and how. Metadata can record it so people and machines can check it. | [4](510A-00-04-metadata.md) |
 | Public / private | Public repositories can be read by anyone with the link. Private repositories can only be seen by people you invite. | [8](510A-00-08-github.md) |
-| Pull | Bring newer changes from GitHub to your computer. | [9](510A-00-09-github-desktop.md) |
+| Pull | Bring newer changes from GitHub to your computer, such as a teammate's edits. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
 | Pull request | A proposed change that someone reviews before it's accepted. | [8](510A-00-08-github.md) |
-| Push | Send your commits from your computer to GitHub. | [9](510A-00-09-github-desktop.md) |
+| Push | Send your commits from your computer to GitHub. Until you push, your changes exist only on your computer. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
 
 ## R
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| README | The file GitHub shows as a repository's front page. Usually `README.md`. | [8](510A-00-08-github.md) |
-| Remote (origin) | The copy of your repository on GitHub. | [9](510A-00-09-github-desktop.md) |
+| README | A file that explains what's in a repository, like a cover page. GitHub shows it automatically on the repository's front page. Usually `README.md`. | [8](510A-00-08-github.md) |
+| Remote (origin) | The copy of your repository on GitHub. GitHub Desktop calls it "origin." | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
 | Render | To turn Markdown marks into formatted text, such as a large bold heading. | [3](510A-00-03-markdown.md) |
-| Repository (repo) | A project folder plus its full history of changes. On GitHub, it's stored online. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
+| Repository (repo) | A folder that GitHub watches. It holds your files and the history of every change to them: a project folder that remembers everything. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
 | Required field | A field every file must have. | [6](510A-00-06-schema.md) |
 | Retrieval | When an AI tool looks up documents before answering a question. | [7](510A-00-07-knowledge-unit.md) |
 | Review | A step where another person checks a change before it becomes official. | [1](510A-00-01-docs-as-code.md) |
@@ -163,21 +167,24 @@ Each term links to the sheets that explain it.
 | Schema | A set of rules describing what a piece of structured information must contain. | [6](510A-00-06-schema.md) |
 | Self-contained | Understandable without reading any other file first. | [7](510A-00-07-knowledge-unit.md) |
 | Self-referential design | Designing for your own habits and preferences instead of the needs of the people who will use what you make. | [2](510A-00-02-problem.md) |
+| Single source of truth | The one place where the official version of something lives. Everything else points to it instead of keeping its own copy. | [8](510A-00-08-github.md) |
 | Structural metadata | Metadata that shows how a document relates to others, such as its reading order. | [4](510A-00-04-metadata.md) |
+| Subjects | The metadata field that says what a topic is about, using words from an allowed list. | [6](510A-00-06-schema.md), [7](510A-00-07-knowledge-unit.md) |
 | Syntax | The marks and the rules for using them. | [3](510A-00-03-markdown.md) |
 
 ## T
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| Taxonomy | A controlled vocabulary for what things are about. In 510A, the list of allowed `topics`. | [6](510A-00-06-schema.md) |
+| Taxonomy | A controlled vocabulary for what things are about. In 510A, the list of allowed `subjects`. | [6](510A-00-06-schema.md) |
 | Text editor | An app for writing plain text files. Unlike a word processor, it adds no hidden formatting. | [10](510A-00-10-vs-code.md) |
+| Topic | A unit of knowledge about one subject that makes sense on its own. In 510A, one Markdown file with frontmatter. | [7](510A-00-07-knowledge-unit.md) |
 
 ## U
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| Unit of knowledge | One file about one topic that makes sense on its own. | [7](510A-00-07-knowledge-unit.md) |
+| Unit of knowledge | Another name for a topic. | [7](510A-00-07-knowledge-unit.md) |
 
 ## V
 
@@ -185,7 +192,7 @@ Each term links to the sheets that explain it.
 |---|---|---|
 | Validate | To check a file against its schema and report anything that breaks the rules. | [6](510A-00-06-schema.md) |
 | Value | The information that goes with a key. In `author: CM Lowry`, the value is `CM Lowry`. | [5](510A-00-05-yaml-frontmatter.md) |
-| Version control | A system that saves every change to a file, along with who made it and when. | [1](510A-00-01-docs-as-code.md) |
+| Version control | A system that saves every change to a file, along with who made it, when, and why. One file holds every earlier version, instead of many copies. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
 | VS Code (Visual Studio Code) | A free text editor from Microsoft, for Mac, Windows, and Linux. | [10](510A-00-10-vs-code.md) |
 
 ## Y
@@ -196,14 +203,13 @@ Each term links to the sheets that explain it.
 
 ## All 510A sheets
 
-
 1. [Sheet 1: Docs as Code](510A-00-01-docs-as-code.md)
 2. [Sheet 2: Defining the Problem](510A-00-02-problem.md)
 3. [Sheet 3: Markdown](510A-00-03-markdown.md)
 4. [Sheet 4: Metadata](510A-00-04-metadata.md)
 5. [Sheet 5: YAML and Frontmatter](510A-00-05-yaml-frontmatter.md)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)

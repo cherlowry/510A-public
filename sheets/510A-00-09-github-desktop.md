@@ -5,7 +5,7 @@ title: GitHub Desktop for Writers
 summary: >
   What GitHub Desktop does, the everyday loop for saving and sharing
   writing, and how it lets you review every change before it's recorded.
-topics:
+subjects:
   - github
   - human-judgment
 week: 0
@@ -21,15 +21,28 @@ license: CC BY-NC 4.0
 
 # GitHub Desktop for Writers
 
-**510A · Sheet 9 of 10 · Topics: GitHub, human judgment**
+GitHub Desktop is an app on your computer that moves your work between your computer and GitHub. GitHub (Sheet 8) is the website where your repository lives. GitHub Desktop is where you manage your files day to day. You need both.
 
-> **Builds on:** Sheet 8 covered GitHub, where your repo lives online. GitHub Desktop moves your work from your computer to it, one commit at a time.
+You don't need to type any commands. You see what changed, describe it, and send it to GitHub with a few clicks.
 
-## What this is
+## Save, commit, and push
 
-GitHub Desktop moves your work between your computer and GitHub. You don't need to type any commands. You see what changed, describe it, and send it up with a few clicks.
+These are three different steps.
 
-## How it works: the everyday loop
+| Step | Where | What it does |
+|---|---|---|
+| **Save** | Your editor, such as VS Code | Saves the file on your computer, the same as always |
+| **Commit** | GitHub Desktop | Saves a labeled snapshot of your changes on your computer. Think of it as "save with a caption." |
+| **Push** | GitHub Desktop | Sends your commits to GitHub |
+
+- GitHub Desktop notices every file you save in your repository folder. You don't have to add files to it.
+- Nothing leaves your computer until you push. A commit that isn't pushed exists only on your computer, so push right after you commit.
+
+## When to commit
+
+Commit when you've done something worth keeping a version of: you finished a draft, added a section, or made a significant edit. You don't need to commit every time you save. Keep each commit to one change, with a note that says what changed.
+
+## The everyday loop
 
 ```
  Pull  →  Edit  →  Review  →  Commit  →  Push
@@ -57,7 +70,7 @@ That matters when AI tools work in the same folder. If an AI tool edits your fil
 
 ## Not covered here
 
-- Branches and merge conflicts.
+- Branches and merge conflicts. These help teams of developers who work on the same files at the same time. You don't need them when you work in your own repository.
 
 ## In class
 
@@ -72,7 +85,7 @@ That matters when AI tools work in the same folder. If an AI tool edits your fil
 4. [Sheet 4: Metadata](510A-00-04-metadata.md)
 5. [Sheet 5: YAML and Frontmatter](510A-00-05-yaml-frontmatter.md)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. **Sheet 9: GitHub Desktop for Writers** (this sheet)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)

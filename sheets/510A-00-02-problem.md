@@ -5,7 +5,7 @@ title: Defining the Problem
 summary: >
   What a problem statement is, why every content project starts with one,
   and how the problem you define shapes your content, metadata, and tools.
-topics:
+subjects:
   - human-judgment
   - content-infrastructure
 week: 0
@@ -102,13 +102,7 @@ The same guide separates **automating** a task, handing it to a machine, from **
 
 **[User Needs + Defining Success](https://pair.withgoogle.com/chapter/user-needs/).** | *Google PAIR. 2019, updated 2021*
 
-**What it's about:** The first chapter of Google's guide for teams building AI products. It helps teams decide whether AI adds real value, or whether a simpler solution would work as well.
-
-**Why read it:** It's practical about when not to use AI, which is rare in material about AI.
-
-**What to think about:** A company that builds AI wrote this. Notice where it still recommends simpler solutions without AI. Why might it do that?
-
-**What to read:** Optional. Read "Find the intersection of user needs and AI strengths" and "Assess automation vs. augmentation."
+Google's guide for teams building AI products, on deciding whether AI adds real value or a simpler solution would do. If you want more, read "Find the intersection of user needs and AI strengths" and "Assess automation vs. augmentation."
 
 ## In class
 
@@ -123,7 +117,7 @@ The same guide separates **automating** a task, handing it to a machine, from **
 4. [Sheet 4: Metadata](510A-00-04-metadata.md)
 5. [Sheet 5: YAML and Frontmatter](510A-00-05-yaml-frontmatter.md)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)

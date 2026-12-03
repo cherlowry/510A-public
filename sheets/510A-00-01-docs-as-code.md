@@ -5,7 +5,7 @@ title: Docs as Code
 summary: >
   What docs as code means, the habits it involves, and how people and
   AI tools use the same documents for different reasons.
-topics:
+subjects:
   - content-infrastructure
   - github
   - markdown-yaml
@@ -97,7 +97,7 @@ People and AI tools often read and use the same files. They need different thing
 4. [Sheet 4: Metadata](510A-00-04-metadata.md)
 5. [Sheet 5: YAML and Frontmatter](510A-00-05-yaml-frontmatter.md)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)

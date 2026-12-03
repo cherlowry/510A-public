@@ -52,7 +52,7 @@ Groups of 4 to 6. Choose a facilitator who makes sure everyone's file is heard b
      example: published
    ```
 
-   **Tip: organize it with comments.** Machines skip comments, so use them to help people read your schema:
+   **A good practice: organize it with comments.** It isn't required, but it makes a schema easier for people to read. Machines skip comments, so you can use them freely:
    - Add a **key** at the top that explains the five parts of each entry.
    - Add **category labels** that group fields answering the same question.
 

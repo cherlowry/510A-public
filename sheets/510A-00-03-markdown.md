@@ -5,7 +5,7 @@ title: Markdown
 summary: >
   What Markdown is, why structure matters more than formatting for
   reuse and AI tools, and the handful of marks you need.
-topics:
+subjects:
   - markdown-yaml
 week: 0
 sequence: 3
@@ -130,13 +130,7 @@ Keep one of these open while you write.
 
 **[Markdown](https://daringfireball.net/projects/markdown/).** | *Gruber, John. 2004*
 
-**What it's about:** Markdown's creator explains what he built and why. His main goal was that a Markdown file should read cleanly as plain text, before any tool formats it.
-
-**Why read it:** It's the original source. It shows that Markdown was designed for readability first, which is why the raw files are easy for both people and machines to read.
-
-**What to think about:** Gruber built Markdown to make writing for the web easier, not to help writers own their work. How did a tool made for one purpose end up serving another?
-
-**What to read:** Optional. Read the Introduction. The rest of the page covers downloads and settings for his original software, which you won't need.
+Markdown's creator explains that he designed it to read cleanly as plain text, before any tool formats it. If you want more, read the Introduction. The rest covers his original software.
 
 ## In class
 
@@ -151,7 +145,7 @@ Keep one of these open while you write.
 4. [Sheet 4: Metadata](510A-00-04-metadata.md)
 5. [Sheet 5: YAML and Frontmatter](510A-00-05-yaml-frontmatter.md)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)

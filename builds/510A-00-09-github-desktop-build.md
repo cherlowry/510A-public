@@ -29,19 +29,30 @@ Pairs. Each partner works in their own repository, then reads the other's histor
 ## Steps
 
 1. **Write first (alone, 3 minutes).** Write down three small changes you'll make to your files, one idea each.
-2. **Get the repo onto your computer (5 minutes).**
+   - *Why:* One idea per change means one clear commit note per change.
+2. **Get the repo onto your computer (5 minutes).** **In GitHub Desktop:**
    1. Go to **File > Clone Repository**.
-   2. Pick your repository and choose a folder on your computer.
+   2. Pick your repository. Choose a folder you'll remember, like Documents.
    3. Click **Clone**.
+   - *Why:* Cloning makes your local copy: a regular folder on your computer, connected to your repository on GitHub. You only clone once. After that, you pull to get updates.
+   - *How you know it worked:* Your repository's name shows under **Current Repository** in the top bar, and the folder is where you chose.
 3. **Run the loop three times (20 minutes).** For each change from step 1:
-   1. Click **Fetch origin** in the top bar. If it changes to **Pull origin**, click it.
-   2. Open your files: **Repository > Open in Visual Studio Code**, or **Repository > Show in Finder**.
-   3. Make the change and save.
-   4. In GitHub Desktop, look at the **Changes** list. Click each file to see what changed.
-   5. In the **Summary** box, write a note that says what changed, like `Fix product name in FAQ`.
-   6. Click **Commit to main**.
-   7. Click **Push origin**.
-4. **Read each other's history (10 minutes).** Open your partner's repository on GitHub and read their commit notes. Could a new teammate tell what changed and why, without opening the files?
+   1. **In GitHub Desktop:** click **Fetch origin** in the top bar. If it changes to **Pull origin**, click it.
+      - *Why:* This checks GitHub for changes your computer doesn't have yet, like the edits you made on the website in Build 8.
+   2. **In GitHub Desktop:** choose **Repository > Open in Visual Studio Code**.
+      - *Why:* This opens the repository folder itself, so you edit your local copy and not a file somewhere else.
+   3. **In VS Code:** make the change and save.
+      - *Why:* Saving works the same as always. GitHub Desktop notices the saved file on its own.
+   4. **In GitHub Desktop:** look at the **Changes** list. Click each file to see what changed.
+      - *Why:* This is your review. Read every change before it becomes part of the record.
+   5. **In GitHub Desktop:** in the **Summary** box, write a note that says what changed, like `Fix product name in FAQ`. Click **Commit to main**.
+      - *How you know it worked:* The Changes list says **No local changes**. The commit is saved, but only on your computer.
+   6. **In GitHub Desktop:** click **Push origin**.
+      - *Why:* This sends your commit to GitHub.
+      - *How you know it worked:* The button in the top bar goes back to **Fetch origin**.
+   7. **On github.com:** refresh your repository page.
+      - *How you know it worked:* Your change and your commit note are there.
+4. **Read each other's history (10 minutes).** **On github.com:** open your partner's repository and read their commit notes. Could a new teammate tell what changed and why, without opening the files?
 
 ## Share out
 
@@ -62,6 +73,8 @@ Show one result. Finish these sentences:
 
 - **Vague notes.** "Updates" tells a reader nothing. Say what changed.
 - **One big commit.** One idea per commit makes the history easy to read.
+- **Committed but not pushed.** If your change isn't on GitHub, look at the top bar. If it says **Push origin**, click it.
+- **Editing the wrong copy.** If GitHub Desktop doesn't show your change, you may have saved a file outside the repository folder. Open files with **Repository > Open in Visual Studio Code**.
 - **A file called `.DS_Store`.** Your Mac makes it on its own. Uncheck it before you commit.
 - **Traveling.** Committing works without internet. If GitHub is unreliable where you are, such as mainland China, keep committing and push when you can connect.
 

@@ -28,7 +28,7 @@ Help students understand the 510A reading sheets. Explain concepts from the shee
 
 - **`status`:** Answer only from sheets marked `published`. Don't use sheets marked `draft` or `retired`. If the only sheet on a topic is a draft, say the topic isn't covered yet.
 - **`updated`:** If two sheets disagree, use the one updated most recently, and say that the sheets disagree so the instructor can fix it.
-- **`topics`:** Use the topics to find the right sheets for a question.
+- **`subjects`:** Use the subjects to find the right sheets for a question.
 - **`title` and `sequence`:** When you name a source, use the sheet's number and title, like "Sheet 4: Metadata."
 - **Glossary:** Define terms the way the glossary does.
 

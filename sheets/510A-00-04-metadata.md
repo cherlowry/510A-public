@@ -5,7 +5,7 @@ title: Metadata
 summary: >
   What metadata is, how each field you choose unlocks something your
   content can do, and why you, not the AI tool, decide what that is.
-topics:
+subjects:
   - content-infrastructure
   - classification
   - provenance
@@ -26,7 +26,7 @@ license: CC BY-NC 4.0
 Metadata is information *about* a document, apart from the content itself. For example:  
 - author name
 - date and time created
-- topics or categories
+- subjects or categories
 - publication status
 
 You can see metadata at the top of this document, above the content you're reading right now.  Metadata turns a document into an information asset: something people and tools can find, sort, check, and reuse. 
@@ -38,7 +38,7 @@ title: Product name rules
 author: CM Lowry
 updated: 2026-11-25
 status: published
-topics: [vocabulary]
+subjects: [vocabulary]
 ```
 
 ## People and machines
@@ -55,7 +55,7 @@ Here is an example of how each might use a metadata field:
 | `author` | Decide whether to trust it | Name the author in a response |
 | `updated` | Check that it's current | Use the latest of several versions |
 | `status` | Know whether it's final | Only show approved answers in a response |
-| `topics` | Find documents on a subject | Pick the right files for a question |
+| `subjects` | Find documents on a subject | Pick the right files for a question |
 | `audience` | Find what applies to them | Give different answers to different audiences |
 | `license` | Know whether they can reuse it | Draft only from content it's allowed to reuse |
 | `ai_use` | Know how the document was made | Tell users whether AI helped write a source |
@@ -76,7 +76,7 @@ Here are three common categories of metadata ([Riley, 2017](https://www.niso.org
 
 | Kind | What it does | Examples from this course |
 |---|---|---|
-| **Descriptive** | Helps people find a document and understand what it's about | `title`, `summary`, `topics` |
+| **Descriptive** | Helps people find a document and understand what it's about | `title`, `summary`, `subjects` |
 | **Administrative** | Helps people manage a document: who made it, when, its status, and how it can be reused | `author`, `created`, `updated`, `status`, `ai_use`, `license` |
 | **Structural** | Shows how a document relates to others | `week`, `sequence` |
 
@@ -111,7 +111,7 @@ A schema is to metadata what a style guide is to writing: one agreed way of doin
 4. **Sheet 4: Metadata** (this sheet)
 5. [Sheet 5: YAML and Frontmatter](510A-00-05-yaml-frontmatter.md)
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
-7. [Sheet 7: How YAML and Markdown Make a Unit of Knowledge](510A-00-07-knowledge-unit.md)
+7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
 9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
 10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)
