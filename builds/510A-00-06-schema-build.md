@@ -7,7 +7,7 @@ format: groups of 4 to 6
 time: 45 minutes
 tools: paper, a text editor
 author: CM Lowry
-updated: 2026-11-30
+updated: 2026-12-08
 status: draft
 ---
 
@@ -96,6 +96,6 @@ Show one result. Finish these sentences:
 
 ---
 
-[Build 1](510A-00-01-docs-as-code-build.md) · [Build 2](510A-00-02-problem-build.md) · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · **Build 6** · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · [Build 9](510A-00-09-github-desktop-build.md) · [Build 10](510A-00-10-vs-code-build.md)
+[Build 1](510A-00-01-docs-as-code-build.md) · [Build 2](510A-00-02-problem-build.md) · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · **Build 6** · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · [Build 9](510A-00-09-vs-code-build.md)
 
 [All builds](README.md) · [Glossary](../sheets/510A-00-glossary.md)

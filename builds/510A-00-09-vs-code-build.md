@@ -1,26 +1,26 @@
 ---
-build_id: 510A-00-10-vs-code-build
+build_id: 510A-00-09-vs-code-build
 course: 510A
 title: "Build: Find Every Name"
-pairs_with: 510A-00-10-vs-code
+pairs_with: 510A-00-09-vs-code
 format: pairs
 time: 35 minutes
 tools: VS Code, GitHub Desktop
 author: CM Lowry
-updated: 2026-11-30
+updated: 2026-12-08
 status: draft
 ---
 
 # Build: Find Every Name
 
-**510A · Build 10 · For [Sheet 10: VS Code for Writing Markdown](../sheets/510A-00-10-vs-code.md)**
+**510A · Build 9 · For [Sheet 9: VS Code for Writing Markdown](../sheets/510A-00-09-vs-code.md)**
 
 > **Goal:** Set up VS Code for writing, then use search across files to find every name used for the same thing and make your files consistent.
 
 ## What you need
 
 - VS Code, installed
-- Your repository from [Build 9](510A-00-09-github-desktop-build.md), on your computer
+- Your repository from [Build 8](510A-00-08-github-build.md), on your computer
 
 ## How you'll work
 
@@ -62,6 +62,6 @@ Show one result. Finish these sentences:
 
 ---
 
-[Build 1](510A-00-01-docs-as-code-build.md) · [Build 2](510A-00-02-problem-build.md) · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · [Build 6](510A-00-06-schema-build.md) · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · [Build 9](510A-00-09-github-desktop-build.md) · **Build 10**
+[Build 1](510A-00-01-docs-as-code-build.md) · [Build 2](510A-00-02-problem-build.md) · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · [Build 6](510A-00-06-schema-build.md) · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · **Build 9**
 
 [All builds](README.md) · [Glossary](../sheets/510A-00-glossary.md)

@@ -14,7 +14,7 @@ week: 0
 sequence: 4
 author: CM Lowry
 created: 2026-11-27
-updated: 2026-11-28
+updated: 2026-12-08
 ai_use: edited
 status: draft
 version: 1.1
@@ -113,8 +113,7 @@ A schema is to metadata what a style guide is to writing: one agreed way of doin
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
 7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
-9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
-10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)
+9. [Sheet 9: VS Code for Writing Markdown](510A-00-09-vs-code.md)
 
 [Glossary](510A-00-glossary.md): every term, A to Z
 

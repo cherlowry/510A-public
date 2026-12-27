@@ -27,9 +27,8 @@ Read these in order. Each sheet builds on the one before it.
 
 | # | Sheet | What it adds |
 |---|---|---|
-| 8 | [GitHub for Writers](510A-00-08-github.md) | Where files live, and where every change is recorded |
-| 9 | [GitHub Desktop for Writers](510A-00-09-github-desktop.md) | Moving your work from your computer to GitHub |
-| 10 | [VS Code for Writing Markdown](510A-00-10-vs-code.md) | Where you do the writing |
+| 8 | [GitHub for Writers](510A-00-08-github.md) | Where files live, how every change is recorded, and how GitHub Desktop moves your work to GitHub |
+| 9 | [VS Code for Writing Markdown](510A-00-09-vs-code.md) | Where you do the writing |
 
 **Reference**
 

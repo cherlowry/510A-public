@@ -12,7 +12,7 @@ subjects:
 week: 0
 author: CM Lowry
 created: 2026-11-26
-updated: 2026-11-27
+updated: 2026-12-08
 ai_use: edited
 status: draft
 version: 1.1
@@ -41,11 +41,11 @@ Each term links to the sheets that explain it.
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| Changes | In GitHub Desktop, the list of files you've edited since your last commit. | [9](510A-00-09-github-desktop.md) |
-| Clone | Copy a repository from GitHub to your computer, which creates the local folder. You clone once. After that, you pull to get updates. | [9](510A-00-09-github-desktop.md) |
+| Changes | In GitHub Desktop, the list of files you've edited since your last commit. | [8](510A-00-08-github.md) |
+| Clone | Download a remote repository from GitHub to your computer, which creates your local repository. You clone once. After that, you pull to get updates. | [8](510A-00-08-github.md) |
 | Code block | In Markdown, text between two lines of three backticks (```` ``` ````), shown exactly as typed. A word after the opening backticks, like `yaml`, labels what's inside. Used for examples. | [3](510A-00-03-markdown.md), [5](510A-00-05-yaml-frontmatter.md) |
-| Command Palette | In VS Code, a search box for every command. | [10](510A-00-10-vs-code.md) |
-| Commit | A labeled snapshot of your changes, saved on your computer. Think of it as "save with a caption." It doesn't reach GitHub until you push. To commit is to save that snapshot. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
+| Command Palette | In VS Code, a search box for every command. | [9](510A-00-09-vs-code.md) |
+| Commit | A labeled snapshot of your changes, saved on your computer. Think of it as "save with a caption." It doesn't reach GitHub until you push. To commit is to save that snapshot. | [8](510A-00-08-github.md) |
 | Content layer | The Markdown body of a file. The information itself. | [7](510A-00-07-knowledge-unit.md) |
 | Content pipeline | The steps content moves through, from the people who write it to the websites and AI tools that use it. | [7](510A-00-07-knowledge-unit.md) |
 | Controlled vocabulary | A fixed list of words a field can use, chosen by people so everyone uses the same word for the same thing. That way, people and tools can find every file that matches. | [6](510A-00-06-schema.md) |
@@ -56,7 +56,7 @@ Each term links to the sheets that explain it.
 |---|---|---|
 | Data type | The kind of value a field holds, such as text, a number, a date, or a list. | [6](510A-00-06-schema.md) |
 | Descriptive metadata | Metadata that helps people find a document and understand what it's about. | [4](510A-00-04-metadata.md) |
-| Docs as code | Managing writing with the same tools and habits software teams use to manage code. | [1](510A-00-01-docs-as-code.md) |
+| Docs as code | Managing writing with the same tools and habits software teams use to manage code. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
 | Document | A container for writing, like a report, manual, or handbook. A print-era idea. One document can hold many topics. | [7](510A-00-07-knowledge-unit.md) |
 | Documentation (docs) | Writing that helps someone understand or use something. Help pages, guides, style guides, and policies are all docs. | [1](510A-00-01-docs-as-code.md) |
 
@@ -65,17 +65,17 @@ Each term links to the sheets that explain it.
 | Term | Plain meaning | Sheets |
 |---|---|---|
 | Epistemic truth | Standardized human judgment about what's considered authoritative within a system. Policies, laws, and style guides are examples. | [7](510A-00-07-knowledge-unit.md) |
-| Explorer | In VS Code, the file list on the left side of the window. | [10](510A-00-10-vs-code.md) |
-| Extension | An add-on that gives VS Code new features. | [10](510A-00-10-vs-code.md) |
+| Explorer | In VS Code, the file list on the left side of the window. | [9](510A-00-09-vs-code.md) |
+| Extension | An add-on that gives VS Code new features. | [9](510A-00-09-vs-code.md) |
 
 ## F
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| Fetch | Check GitHub for changes newer than the copy on your computer. | [9](510A-00-09-github-desktop.md) |
+| Fetch | Check the remote repository for changes your local repository doesn't have yet. | [8](510A-00-08-github.md) |
 | Field | One key and its value together, such as `author: CM Lowry`. | [4](510A-00-04-metadata.md), [5](510A-00-05-yaml-frontmatter.md) |
 | Flavor | A version of Markdown with its own extras. GitHub uses GitHub Flavored Markdown. | [3](510A-00-03-markdown.md) |
-| Folder (workspace) | The project folder you open in VS Code. For this course, your repository folder. | [10](510A-00-10-vs-code.md) |
+| Folder (workspace) | The project folder you open in VS Code. For this course, your repository folder. | [9](510A-00-09-vs-code.md) |
 | Fork | Someone's own copy of your repository. Changes to their copy don't affect yours. | [8](510A-00-08-github.md) |
 | Frontmatter | A block of YAML at the very top of a Markdown file that holds that file's metadata. | [5](510A-00-05-yaml-frontmatter.md) |
 
@@ -85,7 +85,7 @@ Each term links to the sheets that explain it.
 |---|---|---|
 | Git | A version control system. It records every change to every file in a project. | [8](510A-00-08-github.md) |
 | GitHub | A website that stores Git repositories online. It records every change and adds tools for sharing and reviewing files. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
-| GitHub Desktop | A free app for Mac and Windows that connects a folder on your computer to a repository on GitHub. | [9](510A-00-09-github-desktop.md) |
+| GitHub Desktop | A free app for Mac and Windows that connects a folder on your computer to a repository on GitHub. | [8](510A-00-08-github.md) |
 
 ## H
 
@@ -116,7 +116,7 @@ Each term links to the sheets that explain it.
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
-| Local | On your computer. Your local copy of a repository is the folder where you write. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
+| Local | On your computer. Your local repository is the repository folder on your computer, where you write. | [8](510A-00-08-github.md) |
 
 ## M
 
@@ -140,20 +140,20 @@ Each term links to the sheets that explain it.
 | Term | Plain meaning | Sheets |
 |---|---|---|
 | Plain text file | A file that holds only characters, with no hidden formatting. Almost any app can open it. | [1](510A-00-01-docs-as-code.md) |
-| Preview | A view that shows how a Markdown file will look once rendered. In VS Code, it can open as a side panel. | [3](510A-00-03-markdown.md), [10](510A-00-10-vs-code.md) |
+| Preview | A view that shows how a Markdown file will look once rendered. In VS Code, it can open as a side panel. | [3](510A-00-03-markdown.md), [9](510A-00-09-vs-code.md) |
 | Problem statement | A short description of who has a problem, what they need to do, and why it matters, written before anyone decides on a solution. Also called a user need statement. | [2](510A-00-02-problem.md) |
 | Provenance | Who made a file, when, and how. Metadata can record it so people and machines can check it. | [4](510A-00-04-metadata.md) |
 | Public / private | Public repositories can be read by anyone with the link. Private repositories can only be seen by people you invite. | [8](510A-00-08-github.md) |
-| Pull | Bring newer changes from GitHub to your computer, such as a teammate's edits. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
+| Pull | Bring newer changes from GitHub to your computer, such as a teammate's edits. | [8](510A-00-08-github.md) |
 | Pull request | A proposed change that someone reviews before it's accepted. | [8](510A-00-08-github.md) |
-| Push | Send your commits from your computer to GitHub. Until you push, your changes exist only on your computer. | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
+| Push | Send your commits from your computer to GitHub. Until you push, your changes exist only on your computer. | [8](510A-00-08-github.md) |
 
 ## R
 
 | Term | Plain meaning | Sheets |
 |---|---|---|
 | README | A file that explains what's in a repository, like a cover page. GitHub shows it automatically on the repository's front page. Usually `README.md`. | [8](510A-00-08-github.md) |
-| Remote (origin) | The copy of your repository on GitHub. GitHub Desktop calls it "origin." | [8](510A-00-08-github.md), [9](510A-00-09-github-desktop.md) |
+| Remote (origin) | The repository on GitHub. Your local repository stays in sync with it through push and pull. GitHub Desktop calls it "origin." | [8](510A-00-08-github.md) |
 | Render | To turn Markdown marks into formatted text, such as a large bold heading. | [3](510A-00-03-markdown.md) |
 | Repository (repo) | A folder that GitHub watches. It holds your files and the history of every change to them: a project folder that remembers everything. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
 | Required field | A field every file must have. | [6](510A-00-06-schema.md) |
@@ -177,7 +177,7 @@ Each term links to the sheets that explain it.
 | Term | Plain meaning | Sheets |
 |---|---|---|
 | Taxonomy | A controlled vocabulary for what things are about. In 510A, the list of allowed `subjects`. | [6](510A-00-06-schema.md) |
-| Text editor | An app for writing plain text files. Unlike a word processor, it adds no hidden formatting. | [10](510A-00-10-vs-code.md) |
+| Text editor | An app for writing plain text files. Unlike a word processor, it adds no hidden formatting. | [9](510A-00-09-vs-code.md) |
 | Topic | A unit of knowledge about one subject that makes sense on its own. In 510A, one Markdown file with frontmatter. | [7](510A-00-07-knowledge-unit.md) |
 
 ## U
@@ -193,7 +193,7 @@ Each term links to the sheets that explain it.
 | Validate | To check a file against its schema and report anything that breaks the rules. | [6](510A-00-06-schema.md) |
 | Value | The information that goes with a key. In `author: CM Lowry`, the value is `CM Lowry`. | [5](510A-00-05-yaml-frontmatter.md) |
 | Version control | A system that saves every change to a file, along with who made it, when, and why. One file holds every earlier version, instead of many copies. | [1](510A-00-01-docs-as-code.md), [8](510A-00-08-github.md) |
-| VS Code (Visual Studio Code) | A free text editor from Microsoft, for Mac, Windows, and Linux. | [10](510A-00-10-vs-code.md) |
+| VS Code (Visual Studio Code) | A free text editor from Microsoft, for Mac, Windows, and Linux. | [9](510A-00-09-vs-code.md) |
 
 ## Y
 
@@ -211,8 +211,7 @@ Each term links to the sheets that explain it.
 6. [Sheet 6: Schemas](510A-00-06-schema.md)
 7. [Sheet 7: Topics](510A-00-07-knowledge-unit.md)
 8. [Sheet 8: GitHub for Writers](510A-00-08-github.md)
-9. [Sheet 9: GitHub Desktop for Writers](510A-00-09-github-desktop.md)
-10. [Sheet 10: VS Code for Writing Markdown](510A-00-10-vs-code.md)
+9. [Sheet 9: VS Code for Writing Markdown](510A-00-09-vs-code.md)
 
 **Glossary** (this sheet): every term, A to Z
 

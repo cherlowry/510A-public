@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How GitHub works</title>
+  <desc id="d">Your computer holds your files and your local history. Saving changes the file. Committing records a snapshot in your local history. Pushing sends commits to the remote repository on GitHub. Pulling brings commits from GitHub to your computer.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1060" height="440" fill="#ffffff"/>
+
+  <!-- Your computer -->
+  <rect x="20" y="20" width="400" height="400" rx="10" fill="#f6f6f4" stroke="#222" stroke-width="1.5"/>
+  <text x="44" y="54" font-size="16" font-weight="bold" letter-spacing="1">YOUR COMPUTER</text>
+  <text x="44" y="74" font-size="13" fill="#555">Local repository</text>
+
+  <rect x="50" y="95" width="340" height="90" rx="6" fill="#fff" stroke="#222"/>
+  <text x="70" y="125" font-size="16" font-weight="bold">Your files</text>
+  <text x="70" y="148" font-size="13">The folder you write in.</text>
+  <text x="70" y="166" font-size="13"><tspan font-weight="bold">Save</tspan> in VS Code changes the file here.</text>
+
+  <line x1="220" y1="187" x2="220" y2="283" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="236" y="228" font-size="15" font-weight="bold">Commit</text>
+  <text x="236" y="247" font-size="13">saves a labeled snapshot</text>
+
+  <rect x="50" y="287" width="340" height="105" rx="6" fill="#fff" stroke="#222"/>
+  <text x="70" y="317" font-size="16" font-weight="bold">Your history</text>
+  <text x="70" y="340" font-size="13">Every commit: who, when, and a note.</text>
+  <text x="70" y="358" font-size="13">Only on your computer until you push.</text>
+
+  <!-- GitHub -->
+  <rect x="640" y="20" width="400" height="400" rx="10" fill="#f6f6f4" stroke="#222" stroke-width="1.5"/>
+  <text x="664" y="54" font-size="16" font-weight="bold" letter-spacing="1">GITHUB (ONLINE)</text>
+  <text x="664" y="74" font-size="13" fill="#555">Remote repository, called origin</text>
+
+  <rect x="670" y="95" width="340" height="90" rx="6" fill="#fff" stroke="#222" stroke-dasharray="5 4"/>
+  <text x="690" y="125" font-size="16" font-weight="bold">Working with others</text>
+  <text x="690" y="148" font-size="13">Share a link, review pull requests,</text>
+  <text x="690" y="166" font-size="13">track issues.</text>
+
+  <rect x="670" y="287" width="340" height="105" rx="6" fill="#fff" stroke="#222"/>
+  <text x="690" y="317" font-size="16" font-weight="bold">Your files and history</text>
+  <text x="690" y="340" font-size="13">The official, shared copy.</text>
+  <text x="690" y="358" font-size="13">What other people and AI tools see.</text>
+
+  <!-- Push and pull -->
+  <text x="530" y="290" font-size="15" font-weight="bold" text-anchor="middle">Push</text>
+  <text x="530" y="308" font-size="13" text-anchor="middle">sends your commits to GitHub</text>
+  <line x1="392" y1="320" x2="666" y2="320" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="668" y1="360" x2="394" y2="360" stroke="#222" stroke-width="2" marker-end="url(#a)"/>
+  <text x="532" y="382" font-size="15" font-weight="bold" text-anchor="middle">Pull</text>
+  <text x="532" y="400" font-size="13" text-anchor="middle">brings changes from GitHub</text>
+</svg>
