@@ -3,42 +3,48 @@ build_id: 510A-00-09-vs-code-build
 course: 510A
 title: "Build: Find Every Name"
 pairs_with: 510A-00-09-vs-code
-format: pairs
-time: 35 minutes
+format: on your own, with a partner for comparing
+time: 25 minutes
 tools: VS Code, GitHub Desktop
 author: CM Lowry
-updated: 2026-12-08
+updated: 2026-12-26
 status: draft
 ---
 
 # Build: Find Every Name
 
-**510A · Build 9 · For [Sheet 9: VS Code for Writing Markdown](../sheets/510A-00-09-vs-code.md)**
+**510A · Week 5 build · For [Sheet 9: VS Code for Writing Markdown](../sheets/510A-00-09-vs-code.md)**
 
-> **Goal:** Set up VS Code for writing, then use search across files to find every name used for the same thing and make your files consistent.
+> **Goal:** Find every name you use for the same thing, choose the one your system should use, and start your terms list.
 
 ## What you need
 
-- VS Code, installed
-- Your repository from [Build 8](510A-00-08-github-build.md), on your computer
+- Your repository, with the topics you've written so far
 
 ## How you'll work
 
-Pairs. Partners agree on one term to check across both repositories.
+Search your own repository, then compare with a partner.
 
 Shortcuts are for Mac. On Windows, use **Ctrl** instead of **Cmd**.
 
 ## Steps
 
-1. **Write first (alone, 3 minutes).** Pick one important term in your files, like a product name or a role. List every other way people say it.
-2. **Open your repo (5 minutes).** From GitHub Desktop, go to **Repository > Open in Visual Studio Code**. Your files should appear in the Explorer on the left.
-3. **Set up the view (5 minutes).**
-   - Open a file and press **Cmd+K**, then **V**, for a side-by-side preview.
-   - Turn on word wrap if long lines run off the screen: **View > Word Wrap**.
-   - Optional: to show menus in another language, open the Command Palette (**Cmd+Shift+P**), type `Configure Display Language`, and choose one.
-4. **Search every file (10 minutes).** Press **Cmd+Shift+F**. Search for each version of your term from step 1. Write down how many times each one appears.
-5. **Make it consistent (7 minutes).** Choose the preferred term. Change the others. Save with **Cmd+S**. A dot on a file's tab means it has unsaved changes.
-6. **Commit (5 minutes).** In GitHub Desktop, commit with a note like `Use "grower" consistently`, then push.
+1. **Write first (3 minutes).** Pick one important term in your topics, like a product name or a role. List every other way people say it.
+2. **Search every file (6 minutes).** Open your repository from GitHub Desktop with **Repository > Open in Visual Studio Code**. Press **Cmd+Shift+F**. Search for each version from step 1, and write down how many times each one appears.
+3. **Decide (pairs, 4 minutes).** Tell your partner which version your system should use, and why. Which versions are fine to understand but not to write? Which should never appear?
+4. **Start your terms list (7 minutes).** Create a file called `terms.yml`, and add your first entry:
+
+   ```yaml
+   - preferred: grower
+     variants: [farmer, producer]
+     avoid: [supplier]
+     definition: A person or farm that raises the flowers we sell
+   ```
+
+5. **Make it consistent (3 minutes).** Change the other versions in your topics to the preferred term.
+6. **Commit and push (2 minutes).** Write a note like `Use "grower" consistently`.
+
+Your terms list and your subjects list do different jobs. `subjects.yml` labels what a topic is about, so it can be found. `terms.yml` tells the AI which words to use when it writes.
 
 ## Share out
 
@@ -50,9 +56,8 @@ Show one result. Finish these sentences:
 
 ## You're done when
 
-- [ ] Your repo folder is open and its files show in the Explorer
-- [ ] You can open the side-by-side preview
-- [ ] Your term is used the same way in every file
+- [ ] `terms.yml` has at least one full entry
+- [ ] Your term is used the same way in every topic
 - [ ] The change is committed and pushed
 
 ## Watch for
@@ -62,6 +67,6 @@ Show one result. Finish these sentences:
 
 ---
 
-[Build 1](510A-00-01-docs-as-code-build.md) · [Build 2](510A-00-02-problem-build.md) · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · [Build 6](510A-00-06-schema-build.md) · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · **Build 9**
+[Week 1: Trace one fact](510A-00-01-docs-as-code-build.md) · [Week 2: Set up your repository](510A-00-08-github-build.md) · [Week 2: Define the problem](510A-00-02-problem-build.md) · [Week 3: Write your first topic](510A-00-07-knowledge-unit-build.md) · [Week 4: Agree on the rules](510A-00-06-schema-build.md) · **Week 5: Find every name**
 
 [All builds](README.md) · [Glossary](../sheets/510A-00-glossary.md)

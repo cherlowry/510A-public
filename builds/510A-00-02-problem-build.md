@@ -3,47 +3,54 @@ build_id: 510A-00-02-problem-build
 course: 510A
 title: "Build: Define the Problem"
 pairs_with: 510A-00-02-problem
-format: pairs, then groups of 4
-time: 50 minutes
-tools: paper
+format: on your own, then in teams of 3 or 4
+time: 45 minutes (30 on your own, 15 with your team)
+tools: paper, VS Code, GitHub Desktop
 author: CM Lowry
-updated: 2026-12-08
+updated: 2026-12-26
 status: draft
 ---
 
 # Build: Define the Problem
 
-**510A · Build 2 · For [Sheet 2: Defining the Problem](../sheets/510A-00-02-problem.md)**
+**510A · Week 2 build · For [Sheet 2: Defining the Problem](../sheets/510A-00-02-problem.md)**
 
-> **Goal:** Interview a partner about a real information problem and write a problem statement clear enough that a stranger could act on it. No solutions yet.
+> **Goal:** Choose a use case for your content system, and write a problem statement clear enough that a stranger could act on it.
 
 ## What you need
 
-- Paper and pens
-- The parts table from Sheet 2
+- The subject area you chose for your content system
+- The parts table from [Sheet 2](../sheets/510A-00-02-problem.md)
+- Your repository from [Set up your repository](510A-00-08-github-build.md)
 
 ## How you'll work
 
-Pairs, then two pairs join to test each other's statements. In each pair, one partner interviews while the other answers, then you switch. **This build is entirely human: no AI tools.**
+Start on your own. When teams form, test each other's statements. **This build is entirely human: no AI tools.**
 
-## Steps
+## Part 1: On your own (30 minutes)
 
-1. **Write first (alone, 5 minutes).** Think of a time at work or school when you couldn't find, trust, or use information you needed. Write down what happened.
-2. **Interview (pairs, 10 minutes each).** Ask your partner about the time they wrote about. Take notes in their words. Don't suggest solutions.
-   - Who needed the information?
-   - What were they trying to do?
-   - What did they need to know?
-   - Where did they look, and what went wrong?
-   - What would "good" have looked like?
-   - What would be the worst outcome?
-3. **Fill in the parts (alone, 5 minutes).** Use your notes on your partner's problem to fill in each part from Sheet 2: who, task, information, what goes wrong now, what good looks like, and what must never happen.
-4. **Write the statement (alone, 5 minutes).** Turn the parts into two or three sentences:
+1. **Choose what your system produces (5 minutes).** Every system in this course works the same way: a request goes in, and finished content comes out, drawn only from your topics. Pick one output: a **brief**, a **web page**, or a **communication** such as an email. Then complete this sentence:
+
+   > My system turns my topics into [output] for [audience], so they can [do something].
+
+2. **Fill in the six parts (10 minutes).** Think of one real person in your audience.
+   - **Who** needs the information?
+   - **Task:** What are they trying to do?
+   - **Information needed:** What do they need to know?
+   - **What goes wrong now:** Where do they look today, and what happens?
+   - **What good looks like:** How would you know it worked?
+   - **What must never happen:** What would be the worst outcome?
+3. **Write the statement (5 minutes).** Turn the parts into two or three sentences:
 
    > [Who] needs to [task] so that [goal]. Today, [what goes wrong]. Success means [what good looks like].
 
-5. **Check it with your partner (pairs, 5 minutes).** Read the statement aloud. Does it describe their problem accurately? Fix anything they correct.
-6. **Ask about AI (pairs, 5 minutes).** Would a simpler solution work? If AI is involved, should it automate the task or help a person do it?
-7. **Stranger test (groups of 4, 10 minutes).** Swap statements with another pair. Without asking questions, each of you says back who has the problem, what they need, and how you'd know it was solved. Mark anything you had to guess.
+4. **Ask about AI (5 minutes).** Would a simpler solution work? Which parts of the task should a person still do?
+5. **Save it (5 minutes).** In your repository, create a file called `problem.md`. Add the six parts and your statement. In `README.md`, add your use-case sentence, and what your system must never produce. Commit and push, using the [everyday steps](510A-00-08-github-build.md#part-2-the-everyday-steps-use-these-every-week).
+
+## Part 2: With your team (15 minutes)
+
+6. **Stranger test.** Swap statements with a teammate. Without asking questions, say back who has the problem, what they need, and how you'd know it was solved. Mark anything you had to guess.
+7. **Revise.** Fix whatever your teammate had to guess.
 
 ## Share out
 
@@ -55,19 +62,20 @@ Show one result. Finish these sentences:
 
 ## You're done when
 
+- [ ] Your use-case sentence names an output, an audience, and what they can do
 - [ ] Your statement covers all six parts
 - [ ] It describes a problem, not a solution
-- [ ] Your partner agrees it describes their problem
-- [ ] A stranger could say it back without asking questions
+- [ ] A teammate could say it back without asking questions
+- [ ] `problem.md` and your updated README are on GitHub
 
 ## Watch for
 
 - **A solution in disguise.** "Staff need a chatbot" names a tool. Ask what the staff are trying to do.
-- **"Everyone" as the user.** Name a specific group.
+- **"Everyone" as the audience.** Name a specific group.
 - **Needs written as features.** "Needs a search bar" is a feature. "Needs to find the current price" is a need.
 
 ---
 
-[Build 1](510A-00-01-docs-as-code-build.md) · **Build 2** · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · [Build 6](510A-00-06-schema-build.md) · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · [Build 9](510A-00-09-vs-code-build.md)
+[Week 1: Trace one fact](510A-00-01-docs-as-code-build.md) · [Week 2: Set up your repository](510A-00-08-github-build.md) · **Week 2: Define the problem** · [Week 3: Write your first topic](510A-00-07-knowledge-unit-build.md) · [Week 4: Agree on the rules](510A-00-06-schema-build.md) · [Week 5: Find every name](510A-00-09-vs-code-build.md)
 
 [All builds](README.md) · [Glossary](../sheets/510A-00-glossary.md)

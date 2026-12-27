@@ -9,11 +9,11 @@ subjects:
   - content-infrastructure
   - github
   - markdown-yaml
-week: 0
+week: 3
 sequence: 1
 author: CM Lowry
 created: 2026-11-25
-updated: 2026-12-08
+updated: 2026-12-26
 ai_use: edited
 status: draft
 version: 1.0
@@ -86,7 +86,7 @@ People and AI tools often read and use the same files. They need different thing
 
 ## In class
 
-[Build 1: Trace one fact](../builds/510A-00-01-docs-as-code-build.md). Map every copy of one fact, change it, and redraw the map with one source.
+In Week 1, you traced one fact through every place it was copied ([Trace one fact](../builds/510A-00-01-docs-as-code-build.md)). This sheet explains the way of working that keeps one source instead.
 
 ## Index
 

@@ -8,11 +8,11 @@ summary: >
 subjects:
   - markdown-yaml
   - provenance
-week: 0
+week: 4
 sequence: 5
 author: CM Lowry
 created: 2026-11-25
-updated: 2026-12-08
+updated: 2026-12-26
 ai_use: edited
 status: draft
 version: 2.0
@@ -21,7 +21,7 @@ license: CC BY-NC 4.0
 
 # YAML and Frontmatter
 
-YAML, which stands for Yet Another Markdown Language (really), is a simple way to write facts as labeled pairs. In this class, we will use it to write metadata at the top of our markdown files. This is known as *frontmatter*.
+YAML is a simple way to write facts as labeled pairs. In this class, we will use it to write metadata at the top of our markdown files. This is known as *frontmatter*.
 
 When writing frontmatter: 
 
@@ -107,7 +107,7 @@ A short introduction to YAML outside of documentation, covering the rules in thi
 
 ## In class
 
-[Build 5: Label your file](../builds/510A-00-05-yaml-frontmatter-build.md). Add frontmatter to your file and check a partner's.
+[Week 4: Agree on the rules](../builds/510A-00-06-schema-build.md). Add frontmatter to your own topics, and check a teammate's.
 
 ## All 510A sheets
 

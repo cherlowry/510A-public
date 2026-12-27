@@ -10,11 +10,11 @@ subjects:
   - classification
   - provenance
   - human-judgment
-week: 0
+week: 4
 sequence: 4
 author: CM Lowry
 created: 2026-11-27
-updated: 2026-12-08
+updated: 2026-12-26
 ai_use: edited
 status: draft
 version: 1.1
@@ -68,7 +68,7 @@ There's no single right set of fields. Good metadata is the answer to a problem 
 
 The same document can need different metadata for different purposes. A brand guide printed for a new-hire binder may need only a title and a date. The same guide used by an AI tool that answers staff questions also needs a `status`, so the tool can skip drafts and answer only from approved rules.
 
-That's why the problem comes first and the fields follow. [Sheet 2](510A-00-02-problem.md) covers how to define the problem. In class, you'll practice turning a purpose into fields ([Build 4](../builds/510A-00-04-metadata-build.md)).
+That's why the problem comes first and the fields follow. [Sheet 2](510A-00-02-problem.md) covers how to define the problem. In class, you'll practice turning a purpose into fields ([Agree on the rules](../builds/510A-00-06-schema-build.md)).
 
 ## Types of metadata
 
@@ -100,7 +100,7 @@ A schema is to metadata what a style guide is to writing: one agreed way of doin
 
 ## In class
 
-[Build 4: Questions before fields](../builds/510A-00-04-metadata-build.md). Work backward from what you want an AI tool to do, to the fields you need.
+[Week 4: Agree on the rules](../builds/510A-00-06-schema-build.md). Start from the questions people and AI tools ask, and turn them into fields.
 
 ## All 510A sheets
 

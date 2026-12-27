@@ -8,11 +8,11 @@ summary: >
 subjects:
   - human-judgment
   - content-infrastructure
-week: 0
+week: 2
 sequence: 2
 author: CM Lowry
 created: 2026-12-01
-updated: 2026-12-08
+updated: 2026-12-26
 ai_use: edited
 status: draft
 version: 1.0
@@ -106,7 +106,7 @@ Google's guide for teams building AI products, on deciding whether AI adds real 
 
 ## In class
 
-[Build 2: Define the problem](../builds/510A-00-02-problem-build.md). Interview a partner about a real information problem, and write a problem statement a stranger could act on.
+[Week 2: Define the problem](../builds/510A-00-02-problem-build.md). Choose a use case for your content system, and write a problem statement a stranger could act on.
 
 ## All 510A sheets
 

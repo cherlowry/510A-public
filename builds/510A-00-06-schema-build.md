@@ -3,77 +3,91 @@ build_id: 510A-00-06-schema-build
 course: 510A
 title: "Build: Agree on the Rules"
 pairs_with: 510A-00-06-schema
-format: groups of 4 to 6
-time: 45 minutes
-tools: paper, a text editor
+format: teams of 3 or 4, then on your own
+time: 105 minutes (60 in the build, 45 in teamwork)
+tools: VS Code, GitHub Desktop, Claude
 author: CM Lowry
-updated: 2026-12-08
+updated: 2026-12-26
 status: draft
 ---
 
 # Build: Agree on the Rules
 
-**510A · Build 6 · For [Sheet 6: Schemas](../sheets/510A-00-06-schema.md)**
+**510A · Week 4 build · For [Sheet 4: Metadata](../sheets/510A-00-04-metadata.md), [Sheet 5: YAML and Frontmatter](../sheets/510A-00-05-yaml-frontmatter.md) and [Sheet 6: Schemas](../sheets/510A-00-06-schema.md)**
 
-> **Goal:** Settle the differences between your files by agreeing, as a group, on shared fields and allowed values, and notice whose words become the rule.
+> **Goal:** Agree as a team on one shared schema, use it to label your own topics, and test whether the labels work.
 
 ## What you need
 
-- Each person's labeled file from [Build 5](510A-00-05-yaml-frontmatter-build.md)
-- The list of differences from step 6 of [Build 4](510A-00-04-metadata-build.md)
+- The topics you've written so far, in your repository
 - The course schema, [`templates/510A-sheet-schema.yaml`](../templates/510A-sheet-schema.yaml), as a model
-- A text editor
+- Claude, for the AI test
 
 ## How you'll work
 
-Groups of 4 to 6. Choose a facilitator who makes sure everyone's file is heard before the group decides.
+Choose a facilitator who makes sure everyone is heard before the team decides.
 
-## Steps
+| Shared by the team | Your own |
+|---|---|
+| `schema.yml`, in the team repository | `subjects.yml`, in your repository |
+| Field names, required fields, allowed values | Labels for your subject area |
 
-1. **Write first (alone, 3 minutes).** Look at your own frontmatter. Which field would you fight to keep? Which value words would you choose for `status`?
-2. **Lay out the differences (group, 10 minutes).** Put everyone's frontmatter side by side. List every field, and every spelling of each field and value. Example: `status: final`, `status: published`, `status: done`.
-3. **Decide the fields (group, 10 minutes).** For each field, decide together:
-   - Is it **required** in every file, or **optional**?
-   - What kind of value is it: text, a date, a number, or a list?
-   - Does it have a fixed list of **allowed values**? If so, what are they?
-4. **Write it down (group, 10 minutes).** Create a file called `schema.yaml`. Add one entry for each field, following the course schema as a model. Each entry records:
-   - `description`: what the field is for
-   - `required`: yes or no
-   - `kind`: what kind of value it takes, such as text, a date, or one value from a list
-   - `allowed`: the only values it accepts, if it has a fixed list
-   - `example`: a correct value
+You write about different subject areas, so you each need your own subjects list. Sharing the same fields means one evaluation can work on every system later.
+
+## Part 1: Build (60 minutes)
+
+1. **Create the team repository (10 minutes).** One person does this, and everyone watches.
+   1. **In GitHub Desktop:** create a new repository with your team's name, and publish it as private. The steps are the same as in [Set up your repository](510A-00-08-github-build.md).
+   2. **On github.com:** go to **Settings > Collaborators** and invite each teammate and `cherlowry`.
+   3. **Teammates:** accept the invitation from your email or GitHub notifications. Then, **in GitHub Desktop,** choose **File > Clone Repository**, pick the team repository, and click **Clone**.
+   - *Why:* Cloning copies the shared repository to your computer, so you can work on it too.
+2. **Start from questions (alone, 5 minutes).** Write three questions a person or an AI tool would ask before using one of your topics. Give each one a short label, such as `audience` or `status`. Those are your fields.
+3. **Decide the fields (team, 12 minutes).** Put everyone's fields side by side. Look for the same question with a different label. For each field you keep, decide:
+   - Is it **required** or **optional**?
+   - What kind of value is it: text, a date, or a list?
+   - Does it have a fixed list of **allowed values**?
+
+   Keep a `status` field and a `subjects` field. You'll need both later.
+4. **Write the schema (team, 10 minutes).** In the team repository, create `schema.yml`. Add one entry for each field:
 
    ```yaml
    status:
-     description: Whether the file is ready to use
+     description: Whether the topic is ready to use
      required: yes
      kind: one value from the list
      allowed: [draft, published, retired]
      example: published
+
+   subjects:
+     description: What the topic is about
+     required: yes
+     kind: a list of terms from the author's own subjects.yml
+     example: [bins, food-scraps]
    ```
 
-   **A good practice: organize it with comments.** It isn't required, but it makes a schema easier for people to read. Machines skip comments, so you can use them freely:
-   - Add a **key** at the top that explains the five parts of each entry.
-   - Add **category labels** that group fields answering the same question.
+   Commit and push.
+5. **Write your subjects list (alone, 8 minutes).** In **your** repository, create `subjects.yml`. List 5 to 10 terms for your subject area, each with a one-line definition:
 
    ```yaml
-   # For each field:
-   #   description: what the field records
-   #   required:    whether every file must have it
-   #   kind:        what kind of value it takes
-   #   allowed:     the only values it accepts (if there's a fixed list)
-   #   example:     a correct value
-
-   # == Provenance: who made it, when, and how? ==
-
-   author:
-     description: Who wrote the file and stands behind it
-     required: yes
-     kind: text
-     example: Jordan Lee
+   bins: Containers for collecting and storing compost
+   food-scraps: Kitchen leftovers that can be composted
    ```
-5. **Check every file (alone, 7 minutes).** Compare your own file to the group's schema. Fix anything that doesn't follow the rules. Optional: give an AI tool your schema and your file, and ask it to list anything that breaks the rules. Then check its answer yourself.
-6. **Reflect (group, 5 minutes).** Whose words became the allowed values? Whose didn't? What would a new teammate need to know to follow these rules?
+
+6. **Label your topics (alone, 12 minutes).** Add frontmatter to each topic you've written:
+   1. Click at the very start of the first line.
+   2. Type `---` and press Return.
+   3. Add one field per line, following the team schema.
+   4. Type `---` on the line after your last field, then leave one blank line.
+
+   Mark at least one topic `draft` and one `published`.
+7. **Commit and push (3 minutes).**
+
+## Part 2: Test it with your team (45 minutes)
+
+8. **Swap test (15 minutes).** Open a teammate's topic and compare its frontmatter to the schema. Point out anything that doesn't follow the rules. Don't fix it for them.
+9. **AI test (15 minutes).** Give Claude the team schema and one of your topics. Ask it to list anything in the frontmatter that breaks the rules. Then check its answer yourself. What did it miss, or get wrong?
+10. **Fix the schema (10 minutes).** As a team, agree on up to three changes. Update `schema.yml`, and add a short note to the team repository's README saying what you changed and why.
+11. **Reflect (5 minutes).** Whose words became the allowed values? Whose didn't? What would a new teammate need to know to follow these rules?
 
 ## Share out
 
@@ -85,17 +99,29 @@ Show one result. Finish these sentences:
 
 ## You're done when
 
-- [ ] Your group has a `schema.yaml` file with an entry for every field
-- [ ] Every file in the group follows it
-- [ ] You can say whose words became the rule, and why
+- [ ] The team repository has a `schema.yml` file, with an entry for every field
+- [ ] Your instructor and every teammate can open the team repository
+- [ ] Your repository has a `subjects.yml` file
+- [ ] Your topics have frontmatter that follows the schema
+- [ ] You've noted what the swap test and the AI test showed
 
 ## Watch for
 
+- **Fields nobody asks about.** A field nobody uses is clutter. Cut it.
 - **Voting too fast.** Hear every option before deciding. The decision about which words count is the point of this build.
-- **Too many required fields.** Require only what every file truly needs.
+- **Too many required fields.** Require only what every topic truly needs.
+
+| Mistake | Example | Fix |
+|---|---|---|
+| No space after the colon | `status:draft` | `status: draft` |
+| Tabs used for indenting | (invisible) | Use two spaces |
+| Missing closing dashes | Only one `---` line | Add `---` after the last field |
+| Inconsistent field names | `Author` in one file, `author` in another | Pick one spelling. Field names are case-sensitive. |
+| Colon inside unquoted text | `title: Voice: basics` | `title: "Voice: basics"` |
+| Full-width punctuation from a Chinese input method | `title：Brand guide` | Switch to English input: `title: Brand guide` |
 
 ---
 
-[Build 1](510A-00-01-docs-as-code-build.md) · [Build 2](510A-00-02-problem-build.md) · [Build 3](510A-00-03-markdown-build.md) · [Build 4](510A-00-04-metadata-build.md) · [Build 5](510A-00-05-yaml-frontmatter-build.md) · **Build 6** · [Build 7](510A-00-07-knowledge-unit-build.md) · [Build 8](510A-00-08-github-build.md) · [Build 9](510A-00-09-vs-code-build.md)
+[Week 1: Trace one fact](510A-00-01-docs-as-code-build.md) · [Week 2: Set up your repository](510A-00-08-github-build.md) · [Week 2: Define the problem](510A-00-02-problem-build.md) · [Week 3: Write your first topic](510A-00-07-knowledge-unit-build.md) · **Week 4: Agree on the rules** · [Week 5: Find every name](510A-00-09-vs-code-build.md)
 
 [All builds](README.md) · [Glossary](../sheets/510A-00-glossary.md)

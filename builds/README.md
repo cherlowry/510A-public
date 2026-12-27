@@ -1,6 +1,6 @@
 # 510A Builds
 
-Builds are the hands-on part of each class. Each reading in `sheets/` has a build with the same number. Read the sheet before class. Do the build in class.
+Builds are the hands-on part of each class. Read the sheets for the week before class. Do the build in class. For what to turn in and when, see Canvas.
 
 > **Draft for review.** The purpose, scope, and constraints below are a working proposal. Edit them until they match how you want to run the course.
 
@@ -20,26 +20,26 @@ A build is a short, structured activity where you make something and then look a
 - **Small on purpose.** One domain, one use case, and a handful of files. A small build you understand beats a big one you don't.
 - **One step at a time.** Each build adds one thing and tests one thing.
 - **Fits in class.** Each build is planned for 30 to 60 minutes of lab time.
-- **Adds up.** The week 0 builds make the parts. Later builds put those parts to work on a problem you define.
+- **Adds up.** Each build makes one part of your content system. By the end, the parts work together on a problem you define.
 
 ## Constraints
 
 - **People write the sources.** You write the facts, rules, and examples yourself. AI tools can check, test, and extend your work. They don't author your sources.
 - **Start from a problem.** Before you build anything for the course project, you write down what problem it solves, for whom, and how you'll know it worked.
 - **Ask whether AI is needed at all.** Sometimes a simpler tool, or no tool, does the job better.
-- **Everyone builds.** Work in pairs or small groups, and rotate roles each week: builder, tester, note-taker, and presenter.
+- **Everyone builds.** You build your own system, and your team helps you test it.
 - **Explain it plainly.** If you can't explain your build to a non-technical colleague, simplify it.
 
 ## Where the course project starts: the problem
 
-The week 0 builds teach the parts. The course project starts with a problem statement. The Metadata sheet lays out the order:
+Your content system starts with a problem statement. The Metadata sheet lays out the order:
 
 1. Decide what you want to build.
 2. Create the content it needs.
 3. Define the metadata for that content.
 4. Use the content in your build.
 
-Step 1 is where the most important judgment happens, so it has its own reading and build: [Sheet 2](../sheets/510A-00-02-problem.md) and [Build 2](510A-00-02-problem-build.md).
+Step 1 is where the most important judgment happens, so it has its own reading and build: [Sheet 2](../sheets/510A-00-02-problem.md) and [Define the problem](510A-00-02-problem-build.md).
 
 ## How each class runs
 
@@ -51,16 +51,13 @@ Step 1 is where the most important judgment happens, so it has its own reading a
 
 ## Builds
 
-| # | Build | Pairs with | Tools |
-|---|---|---|---|
-| 1 | [Trace one fact](510A-00-01-docs-as-code-build.md) | [Docs as Code](../sheets/510A-00-01-docs-as-code.md) | Paper, sticky notes |
-| 2 | [Define the problem](510A-00-02-problem-build.md) | [Defining the Problem](../sheets/510A-00-02-problem.md) | Paper |
-| 3 | [Mark the meaning](510A-00-03-markdown-build.md) | [Markdown](../sheets/510A-00-03-markdown.md) | Paper, a text editor, an AI chat tool |
-| 4 | [Questions before fields](510A-00-04-metadata-build.md) | [Metadata](../sheets/510A-00-04-metadata.md) | Paper |
-| 5 | [Label your file](510A-00-05-yaml-frontmatter-build.md) | [YAML and Frontmatter](../sheets/510A-00-05-yaml-frontmatter.md) | A text editor |
-| 6 | [Agree on the rules](510A-00-06-schema-build.md) | [Schemas](../sheets/510A-00-06-schema.md) | Paper, a text editor |
-| 7 | [Make it stand alone](510A-00-07-knowledge-unit-build.md) | [Topics](../sheets/510A-00-07-knowledge-unit.md) | A text editor, optional AI tool |
-| 8 | [Set up and commit](510A-00-08-github-build.md) | [GitHub](../sheets/510A-00-08-github.md) | GitHub Desktop, the GitHub website |
-| 9 | [Find every name](510A-00-09-vs-code-build.md) | [VS Code](../sheets/510A-00-09-vs-code.md) | VS Code |
+| Week | Build | Pairs with | Time | Tools |
+|---|---|---|---|---|
+| 1 | [Trace one fact](510A-00-01-docs-as-code-build.md) | [1 Docs as Code](../sheets/510A-00-01-docs-as-code.md) | 40 minutes | Paper, sticky notes |
+| 2 | [Set up your repository](510A-00-08-github-build.md) | [8 GitHub](../sheets/510A-00-08-github.md) | 30 minutes | GitHub Desktop, VS Code, the GitHub website |
+| 2 | [Define the problem](510A-00-02-problem-build.md) | [2 Defining the Problem](../sheets/510A-00-02-problem.md) | 45 minutes | Paper, VS Code, GitHub Desktop |
+| 3 | [Write your first topic](510A-00-07-knowledge-unit-build.md) | [3 Markdown](../sheets/510A-00-03-markdown.md), [7 Topics](../sheets/510A-00-07-knowledge-unit.md) | 60 minutes | VS Code, GitHub Desktop |
+| 4 | [Agree on the rules](510A-00-06-schema-build.md) | [4 Metadata](../sheets/510A-00-04-metadata.md), [5 YAML and Frontmatter](../sheets/510A-00-05-yaml-frontmatter.md), [6 Schemas](../sheets/510A-00-06-schema.md) | 105 minutes | VS Code, GitHub Desktop, Claude |
+| 5 | [Find every name](510A-00-09-vs-code-build.md) | [9 VS Code](../sheets/510A-00-09-vs-code.md) | 25 minutes | VS Code, GitHub Desktop |
 
-**About the order:** the readings go from ideas to tools. In class, you may need tools sooner. Builds 3, 5, 6, and 7 need a text editor. If students haven't set one up, run Builds 8 and 9 in the first lab, or let students use any plain text editor until then.
+Builds for Weeks 6 to 8 are coming soon.

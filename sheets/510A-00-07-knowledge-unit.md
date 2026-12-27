@@ -10,11 +10,11 @@ subjects:
   - content-standards
   - provenance
   - retrieval
-week: 0
+week: 3
 sequence: 7
 author: CM Lowry
 created: 2026-11-25
-updated: 2026-12-08
+updated: 2026-12-26
 ai_use: edited
 status: draft
 version: 1.0
@@ -27,7 +27,7 @@ A **topic** is a unit of knowledge about one subject. It's complete enough for a
 
 In this course, we will write topics, and each one will be a Markdown file with frontmatter. These files will serve as a **knowledge base** for your content project. A knowledge base is the content in a content pipeline: the facts and information the pipeline uses to build things, answer questions, and do other tasks. Your topics are your project's source of epistemic truth.
 
-A topic can be a few lines or several pages. It might be:
+A topic can be a few lines or several pages. In this course, each topic is about one page. A topic might be:
 
 - A term and its definition
 - An explainer about how something works or why it matters
@@ -122,7 +122,7 @@ A current look at whether writing for AI tools needs new rules. His answer is mo
 
 ## In class
 
-[Build 7: Make it stand alone](../builds/510A-00-07-knowledge-unit-build.md). Write one topic yourself and test whether it makes sense on its own.
+[Week 3: Write your first topic](../builds/510A-00-07-knowledge-unit-build.md). Write one topic yourself, and test whether it makes sense on its own.
 
 ## All 510A sheets
 

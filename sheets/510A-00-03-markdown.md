@@ -7,11 +7,11 @@ summary: >
   reuse and AI tools, and the handful of marks you need.
 subjects:
   - markdown-yaml
-week: 0
+week: 3
 sequence: 3
 author: CM Lowry
 created: 2026-11-25
-updated: 2026-12-08
+updated: 2026-12-26
 ai_use: edited
 status: draft
 version: 1.1
@@ -134,7 +134,7 @@ Markdown's creator explains that he designed it to read cleanly as plain text, b
 
 ## In class
 
-[Build 3: Mark the meaning](../builds/510A-00-03-markdown-build.md). Label a page by what each part is, write it in Markdown, and find the Markdown in an AI tool's answers.
+[Week 3: Write your first topic](../builds/510A-00-07-knowledge-unit-build.md). Write a topic in Markdown, marking what each part is.
 
 ## Index
 
