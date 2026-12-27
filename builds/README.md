@@ -2,8 +2,6 @@
 
 Builds are the hands-on part of each class. Read the sheets for the week before class. Do the build in class. For what to turn in and when, see Canvas.
 
-> **Draft for review.** The purpose, scope, and constraints below are a working proposal. Edit them until they match how you want to run the course.
-
 ## What a build is
 
 A build is a short, structured activity where you make something and then look at what it shows. Sometimes you make a file. Sometimes you make a map on paper, a list on sticky notes, or a decision with your group. A build doesn't always mean using tech tools.

@@ -8,7 +8,7 @@ time: 45 minutes (30 on your own, 15 with your team)
 tools: paper, VS Code, GitHub Desktop
 author: CM Lowry
 updated: 2026-12-26
-status: draft
+status: published
 ---
 
 # Build: Define the Problem

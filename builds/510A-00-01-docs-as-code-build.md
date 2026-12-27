@@ -8,7 +8,7 @@ time: 40 minutes
 tools: paper, sticky notes, markers
 author: CM Lowry
 updated: 2026-12-26
-status: draft
+status: published
 ---
 
 # Build: Trace One Fact

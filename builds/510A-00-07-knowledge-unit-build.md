@@ -8,7 +8,7 @@ time: 60 minutes
 tools: VS Code, GitHub Desktop
 author: CM Lowry
 updated: 2026-12-26
-status: draft
+status: published
 ---
 
 # Build: Write Your First Topic

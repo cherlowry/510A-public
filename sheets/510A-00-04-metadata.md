@@ -16,7 +16,7 @@ author: CM Lowry
 created: 2026-11-27
 updated: 2026-12-26
 ai_use: edited
-status: draft
+status: published
 version: 1.1
 license: CC BY-NC 4.0
 ---

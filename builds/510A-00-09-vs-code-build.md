@@ -8,7 +8,7 @@ time: 25 minutes
 tools: VS Code, GitHub Desktop
 author: CM Lowry
 updated: 2026-12-26
-status: draft
+status: published
 ---
 
 # Build: Find Every Name

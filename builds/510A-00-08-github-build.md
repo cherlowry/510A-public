@@ -8,7 +8,7 @@ time: 30 minutes
 tools: GitHub Desktop, VS Code, the GitHub website
 author: CM Lowry
 updated: 2026-12-26
-status: draft
+status: published
 ---
 
 # Build: Set Up Your Repository

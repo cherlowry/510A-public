@@ -8,7 +8,7 @@ time: 105 minutes (60 in the build, 45 in teamwork)
 tools: VS Code, GitHub Desktop, Claude
 author: CM Lowry
 updated: 2026-12-26
-status: draft
+status: published
 ---
 
 # Build: Agree on the Rules
